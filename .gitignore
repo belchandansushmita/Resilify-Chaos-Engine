@@ -1,0 +1,18 @@
+```text
+# Node dependencies
+node_modules/
+/resilify-frontend/node_modules/
+
+# Java build artifacts
+target/
+*.class
+.gradle/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Secret files
+.env
+.env.local
